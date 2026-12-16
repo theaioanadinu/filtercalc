@@ -71,7 +71,7 @@ Testele verifică, printre altele, că filtrele Butterworth/Bessel au −3 dB la
 
 ## Planuri
 
-- [ ] interfață web (Streamlit)
+- [ ] interfață web
 - [ ] optimizarea alegerii condensatorului pentru eroare minimă după rotunjire
 - [ ] export netlist SPICE pentru verificare în LTspice / OrCAD
 - [ ] filtre trece-bandă
