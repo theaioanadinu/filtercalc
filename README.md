@@ -16,7 +16,7 @@ Alegi tipul, ordinul și frecvența de tăiere, iar programul:
 ## Instalare
 
 ```bash
-git clone https://github.com/USERNAME/filtercalc.git
+git clone https://github.com/theaioanadinu/filtercalc.git
 cd filtercalc
 pip install -e ".[dev]"
 ```
